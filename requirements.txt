@@ -1,0 +1,8 @@
+requests
+numpy
+geopy
+Pillow
+python-dotenv
+scikit-image
+streamlit
+streamlit
